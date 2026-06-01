@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>عملیات غدیر</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg"></div>
+
+<div class="container">
+<div class="glass hero">
+<h1>⚔️ عملیات غدیر</h1>
+<p>سه مأموریت اختصاصی دریافت کن و قبل از پایان زمان تکمیلشان کن.</p>
+</div>
+
+<div id="registerCard" class="glass card">
+<h2>ثبت نام</h2>
+<input id="fullname" placeholder="نام و نام خانوادگی">
+<input id="grade" placeholder="پایه تحصیلی">
+<input id="code" placeholder="کد شرکت‌کننده">
+<button onclick="register()">ورود به عملیات</button>
+</div>
+
+<div id="dashboard" style="display:none">
+<div class="glass top">
+<div>
+<div id="userName"></div>
+<div id="userInfo"></div>
+</div>
+<div id="timer"></div>
+</div>
+
+<div class="glass stats">
+ماموریت‌های تکمیل شده: <span id="doneCount">0</span>/3
+</div>
+
+<div id="tasks"></div>
+</div>
+</div>
+
+<div id="modal" class="modal">
+<div class="modal-content">
+<h3>تأیید مأموریت</h3>
+<p>آیا این مأموریت را کامل انجام داده‌ای؟</p>
+<button id="confirmBtn">بله، انجام شد</button>
+<button onclick="closeModal()">انصراف</button>
+</div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

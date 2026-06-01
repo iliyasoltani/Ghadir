@@ -1,0 +1,61 @@
+
+*{box-sizing:border-box}
+body{
+margin:0;
+font-family:tahoma;
+background:linear-gradient(135deg,#064e3b,#0f172a);
+min-height:100vh;
+color:white;
+}
+.container{max-width:900px;margin:auto;padding:20px}
+.glass{
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(12px);
+border:1px solid rgba(255,255,255,.15);
+border-radius:20px;
+}
+.hero{text-align:center;padding:25px;margin-bottom:20px}
+.card{padding:20px}
+input{
+width:100%;padding:14px;margin:8px 0;
+border:none;border-radius:12px;
+}
+button{
+padding:12px 18px;border:none;border-radius:12px;
+cursor:pointer;font-weight:bold;
+}
+.top{
+display:flex;justify-content:space-between;
+padding:18px;margin-bottom:15px;
+}
+.stats{padding:15px;margin-bottom:15px}
+.task{
+padding:18px;margin-bottom:15px;
+border-radius:18px;
+}
+.pending{border-right:8px solid #facc15}
+.done{border-right:8px solid #22c55e}
+.expired{border-right:8px solid #64748b;opacity:.7}
+.badge{
+display:inline-block;
+padding:5px 10px;
+border-radius:999px;
+background:rgba(255,255,255,.12)
+}
+.modal{
+display:none;
+position:fixed;inset:0;
+background:rgba(0,0,0,.75)
+}
+.modal-content{
+background:white;color:black;
+max-width:350px;
+margin:20vh auto;
+padding:20px;
+border-radius:18px;
+text-align:center;
+}
+#timer{
+font-size:22px;
+font-weight:bold;
+}
